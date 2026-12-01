@@ -1,0 +1,9 @@
+# Versions used for the CPU demo with local yolo11n-pose.pt weights.
+# Tested on standard CPython 3.14.3, Windows x64 (not free-threaded).
+torch==2.14.0
+torchvision==0.29.0
+ultralytics==8.4.168
+opencv-python==5.0.0.93
+pyserial==3.5
+numpy==2.5.3
+pillow==12.3.0
